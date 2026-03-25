@@ -1,1 +1,10 @@
+<<<<<<< HEAD
 Master here i am not contributing to this file bug is fixed
+=======
+Master here i am contributing to this file
+
+
+
+
+I am fixing this bug
+>>>>>>> bugfix2
